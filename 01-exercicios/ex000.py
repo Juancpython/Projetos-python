@@ -1,0 +1,1 @@
+print('PT-BR: Olá, Mundo \nEN-US: Hello, World')
